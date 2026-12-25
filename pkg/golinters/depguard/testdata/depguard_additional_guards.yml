@@ -5,6 +5,8 @@ linters:
     depguard:
       rules:
         main:
+          files:
+            - "${base-path}/depguard_additional_guards.go"
           deny:
             - pkg: fmt
               desc: "nope"

@@ -6,7 +6,7 @@ linters:
       rules:
         main:
           files:
-            - "!**/*_ignore_file_rules.go"
+            - "!${config-path}/*_ignore_file_rules.go"
           deny:
             - pkg: compress
               desc: "nope"
